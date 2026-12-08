@@ -6,13 +6,6 @@ const linkedinUrl = "https://www.linkedin.com/in/arya-venkat-81526b245/"; // Upd
 
 const projects = [
   {
-    title: "PortfolioBro",
-    description:
-      "Built a paper investment portfolio tracker that records stock trades and uses average-cost accounting to calculate holdings and realized and unrealized gains. The backend uses PostgreSQL transactions to prevent concurrent trades from overselling a position.",
-    tech: ["Java", "Spring Boot", "PostgreSQL", "REST APIs", "JUnit"],
-    github: "https://github.com/avenkat28/portfolio-bro"
-  },
-  {
     title: "RiskWeeks",
     description:
       "Built a semester planning web app that helps students identify deadline clusters and high-risk weeks from their syllabi. The app turns course dates, grade-critical work, and prep actions into a dashboard for planning ahead.",
@@ -93,14 +86,6 @@ const skillGroups = [
 ];
 
 const experiences = [
-  {
-    title: "AI Engineering Intern",
-    organization: "Pantry",
-    timeframe: "Jun 2026 – Aug 2026",
-    location: "Remote",
-    description:
-      "Built Python scripts to clean and standardize recipe and nutrition data for AI-powered meal recommendations. Evaluated suggestions against dietary preferences, calorie targets, and ingredient restrictions, and added validation checks to flag missing nutrition information."
-  },
   {
     title: "Research Intern",
     organization: "UT Dallas StaRLing Lab",
@@ -228,8 +213,8 @@ export default function Home() {
             <p className="text-lg leading-8 text-slate-700">
               I am a Computer Science and Business student at Northeastern University concentrating in fintech. I enjoy
               building practical software, working with data, and using technology to solve business problems. My
-              experience includes evaluating AI-powered meal recommendations at Pantry and researching football transfer
-              values at UT Dallas. My projects span full-stack development, fintech, and sports analytics.
+              experience includes researching football transfer values at UT Dallas. My projects span full-stack development
+              and sports analytics.
             </p>
           </div>
         </div>
